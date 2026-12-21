@@ -1,9 +1,9 @@
 import { createApp } from 'vue'
+import '@fontsource-variable/newsreader/opsz.css'
+import '@fontsource-variable/newsreader/opsz-italic.css'
+import '@fontsource/ibm-plex-mono/400.css'
+import '@fontsource/ibm-plex-mono/500.css'
+import './style.css'
 import App from './App.vue'
-import router from './router'
-import store from './store'
-import './assets/index.css'
-import "bootstrap/dist/css/bootstrap.min.css"
-import "bootstrap"
 
-createApp(App).use(store).use(router).mount('#app')
+createApp(App).mount('#app')
