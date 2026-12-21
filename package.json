@@ -2,6 +2,9 @@
   "name": "portofolio",
   "version": "2.0.0",
   "private": true,
+  "engines": {
+    "node": ">=22.12"
+  },
   "type": "module",
   "scripts": {
     "dev": "vite",
