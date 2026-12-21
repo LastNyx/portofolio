@@ -118,45 +118,18 @@ export const clientWork = [
 // My own projects. `repo` set = public on GitHub.
 export const ownWork = [
   {
+    title: 'nyx-agent',
+    summary:
+      'My always-on personal agent. It drives the Claude CLI as one warm process per chat and runs a Kanban board of coding workers and nightly routines on one machine, with a shared Postgres + pgvector memory server and its own Android app.',
+    stack: ['Python', 'WebSockets', 'PostgreSQL', 'pgvector'],
+    repo: '',
+  },
+  {
     title: 'hermes-dev-team',
     summary:
       'A small dev team for an AI agent: a planner hands tickets to headless dev, reviewer, docs and researcher workers, each locked to an allow-list. A worker that switches branches or pushes fails the run.',
     stack: ['Python', 'Claude Code'],
     repo: 'https://github.com/LastNyx/hermes-dev-team',
-  },
-  {
-    title: 'hermes-mobile-remote',
-    summary:
-      'Android remote for Hermes Agent: chat, follow live runs and approve tool calls from the phone, through a small bridge on the PC over local Wi-Fi with a pinned certificate, or Tailscale.',
-    stack: ['Kotlin', 'Jetpack Compose', 'Python'],
-    repo: 'https://github.com/LastNyx/hermes-mobile-remote',
-  },
-  {
-    title: 'guisedesk',
-    summary:
-      'A Linux-first desktop app for chat and social accounts, each one in its own sealed browser session.',
-    stack: ['Electron', 'TypeScript'],
-    repo: 'https://github.com/LastNyx/guisedesk',
-  },
-  {
-    title: 'Nyx',
-    summary:
-      'My always-on personal agent. It runs chat, a Kanban board of coding workers and nightly routines on one machine, with a shared memory server behind it.',
-    stack: ['Python', 'PostgreSQL', 'pgvector', 'Kotlin'],
-    repo: '',
-  },
-  {
-    title: 'saku',
-    summary:
-      'Personal money tracker: transactions, budgets, net worth and Indonesian stock prices, with a web app and an Android app on top of one API.',
-    stack: ['Go', 'PostgreSQL', 'Vue 3', 'Kotlin'],
-    repo: '',
-  },
-  {
-    title: 'Hearthvein',
-    summary: 'A techno-fantasy city builder, made in my spare time.',
-    stack: ['Godot 4', 'GDScript'],
-    repo: 'https://github.com/LastNyx/hearthvein',
   },
 ]
 

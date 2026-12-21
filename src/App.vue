@@ -1,5 +1,12 @@
 <script setup>
+import { onMounted } from 'vue'
 import { profile, experience, clientWork, ownWork, stack } from './content.js'
+import { playIntro, playScrollEntries } from './motion.js'
+
+onMounted(() => {
+  playIntro()
+  playScrollEntries()
+})
 
 </script>
 
