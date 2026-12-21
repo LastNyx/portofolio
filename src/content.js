@@ -43,9 +43,9 @@ export const experience = [
 export const clientWork = [
   {
     title: 'Integrated POS, inventory, logistic and HR system',
-    status: 'In production',
+    status: 'Maintained',
     summary:
-      'Built for a local tire, retread tire, roof and oxygen company, on top of the company base project. Since then extending it with item production, accounting and reporting.',
+      'Built for a local tire, retread tire, roof and oxygen company, on top of the company base project. Live and in maintenance, which in practice means a steady stream of new features: item production, accounting and reporting so far.',
     detail: [
       'Every invoice, receipt and production order posts its own journal, so the books are kept inside the same system.',
       'Moved the client off their old desktop accounting software: about 6,500 products, opening stock and open receivables matched code by code before the cut-over.',
@@ -55,7 +55,7 @@ export const clientWork = [
   },
   {
     title: 'Heavy vehicle rental system',
-    status: 'Rebuilding',
+    status: 'Go-live soon',
     summary:
       'Part of the team that is rebuilding and fixing a heavy vehicle rental system: contracts, vehicle transfers between projects, fuel tanks and fuel transfers.',
     detail: [
@@ -66,40 +66,32 @@ export const clientWork = [
   },
   {
     title: 'Point of sales for a local supermarket',
-    status: 'In production',
+    status: 'Maintained',
     summary:
-      'Member of the team that built it. Each store runs its own server so the tills keep selling when the internet drops, and stores sync with one central system.',
+      'Member of the team that built it, and still updating it while the stores use it every day. Each store runs its own server so the tills keep selling when the internet drops, and stores sync with one central system.',
     detail: [
       'New till versions go to pilot stores first, then get promoted to every other store without a rebuild.',
     ],
     stack: ['NestJS', 'Electron', 'React TypeScript', 'PostgreSQL'],
   },
   {
-    title: 'Accounting microservice',
-    status: 'In use',
-    summary:
-      'A REST API that handles the accounting transactions for several of the newer projects, so each project does not need its own journal and ledger code.',
-    detail: [],
-    stack: ['NestJS', 'TypeORM', 'MySQL'],
-  },
-  {
     title: 'Company base project',
-    status: 'In use',
+    status: 'Rebuilding',
     summary:
-      'Helped create the base project the company starts new work from: services, error handler, authentication and authorization, and front-end templates.',
+      'Helped create the base project the company starts new work from: services, error handler, authentication and authorization, and front-end templates. Now rebuilding it from scratch to replace the old one.',
     detail: [],
     stack: ['NestJS', 'React TypeScript'],
   },
   {
     title: 'Hospital canteen management',
-    status: 'Feature work',
+    status: 'Done',
     summary: 'Added features to an existing hospital canteen management project.',
     detail: [],
     stack: ['Laravel', 'Vanilla JS'],
   },
   {
     title: 'ERP with a chat assistant',
-    status: 'Ongoing',
+    status: 'Built, awaiting a client',
     summary:
       'An ERP with an MCP server and a Telegram bot on top, so staff can look up stock or invoices from a chat instead of opening the web app.',
     detail: [],
@@ -107,7 +99,7 @@ export const clientWork = [
   },
   {
     title: 'Offline sales-order app',
-    status: 'In development',
+    status: 'In talks with a client',
     summary:
       'An Android app for salespeople who visit shops without signal: orders are written offline, synced when the connection comes back, and exported to Excel for the client\'s accounting software.',
     detail: [],

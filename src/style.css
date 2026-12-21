@@ -31,13 +31,32 @@ html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
 
 body {
   margin: 0;
-  background: var(--paper);
+  /* Faint ledger ruling: one rule every 2rem, like a bookkeeping pad. */
+  background:
+    repeating-linear-gradient(
+      to bottom,
+      transparent 0 calc(2rem - 1px),
+      color-mix(in oklab, var(--rule) 55%, transparent) calc(2rem - 1px) 2rem
+    ),
+    var(--paper);
   color: var(--ink);
   font-family: var(--serif);
   font-size: 1.125rem;
   line-height: 1.6;
   font-optical-sizing: auto;
   text-rendering: optimizeLegibility;
+}
+
+/* Margin line down the left, double like the totals rule. */
+body::before {
+  content: '';
+  position: fixed;
+  inset-block: 0;
+  left: calc(max(0px, (100vw - var(--wrap)) / 2) + var(--gutter) * 0.45);
+  width: 4px;
+  border-inline: 1px solid color-mix(in oklab, var(--accent) 30%, transparent);
+  pointer-events: none;
+  z-index: -1;
 }
 
 ::selection { background: var(--accent); color: var(--paper); }
@@ -289,6 +308,8 @@ section + section { margin-top: clamp(4rem, 9vw, 7rem); }
 @media (max-width: 56rem) {
   .intro-body, .own, .exp li { grid-template-columns: minmax(0, 1fr); }
   .exp-dates { padding-top: 0; }
+  .top nav { gap: 0.25rem; margin-inline: -0.4rem; font-size: 0.8125rem; }
+  .top nav a { padding-inline: 0.4rem; white-space: nowrap; }
   .ledger-cols { display: none; }
   .ledger { border-top: 1px solid var(--ink); }
   .entry summary {

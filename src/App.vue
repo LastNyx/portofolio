@@ -28,11 +28,13 @@ onMounted(() => {
         <p class="lede">
           {{ profile.role }} since May 2022, based in {{ profile.place }}. I build REST APIs with NestJS
           and front ends with React TypeScript, mostly point of sales, inventory and accounting systems for
-          local businesses. On my own time I build the AI agent tooling that helps me write them.
+          local businesses. I work AI-first: agents I built myself plan the tickets, write the code and review
+          each other, and I read and approve every change before it merges.
         </p>
         <dl class="facts">
           <div><dt>Writing code</dt><dd>since {{ profile.since }}</dd></div>
           <div><dt>Day to day</dt><dd>NestJS, React TypeScript</dd></div>
+          <div><dt>Workflow</dt><dd>AI agents, human review</dd></div>
           <div><dt>GitHub</dt><dd><a :href="profile.github">LastNyx</a></dd></div>
         </dl>
       </div>
