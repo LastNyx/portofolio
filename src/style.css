@@ -134,7 +134,7 @@ section + section { margin-top: clamp(4rem, 9vw, 7rem); }
   gap: 0.5rem;
   margin-bottom: 1.75rem;
 }
-.section-head h2, .split h2 { font-size: clamp(1.75rem, 3.6vw, 2.5rem); letter-spacing: -0.015em; }
+.section-head h2, .tools h2 { font-size: clamp(1.75rem, 3.6vw, 2.5rem); letter-spacing: -0.015em; }
 .section-head p { color: var(--muted); max-width: 60ch; }
 
 /* Ledger: ruled rows, a double rule closing the book like a totalled column. */
@@ -219,9 +219,23 @@ section + section { margin-top: clamp(4rem, 9vw, 7rem); }
   margin-top: 0.25rem;
 }
 
-/* Stack + earlier */
-.split { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 3rem 4rem; }
-.split h2 { margin-bottom: 1.25rem; }
+/* Experience */
+.exp { list-style: none; margin: 0; padding: 0; border-top: 3px double var(--ink); }
+.exp li {
+  display: grid;
+  grid-template-columns: 12rem minmax(0, 1fr);
+  gap: 0.25rem 2rem;
+  padding-block: 1.25rem;
+  border-bottom: 1px solid var(--rule);
+}
+.exp-dates { font-family: var(--mono); font-size: 0.8125rem; color: var(--muted); padding-top: 0.35rem; }
+.exp-main { display: grid; gap: 0.2rem; max-width: 62ch; }
+.exp h3 { font-size: 1.375rem; font-weight: 500; }
+.exp-note { margin-top: 0.35rem; }
+
+/* Tools */
+.tools > div { max-width: 46rem; }
+.tools h2 { margin-bottom: 1.25rem; }
 .stack { margin: 0; border-top: 3px double var(--ink); }
 .stack div {
   display: grid;
@@ -232,9 +246,6 @@ section + section { margin-top: clamp(4rem, 9vw, 7rem); }
 }
 .stack dt { font-family: var(--mono); font-size: 0.8125rem; color: var(--muted); padding-top: 0.2rem; }
 .stack dd { margin: 0; }
-.earlier { list-style: none; margin: 0; padding: 0; border-top: 3px double var(--ink); }
-.earlier li { display: grid; gap: 0.1rem; padding-block: 0.7rem; border-bottom: 1px solid var(--rule); }
-.earlier .muted { font-family: var(--mono); font-size: 0.8125rem; }
 
 /* Contact */
 .contact { padding-bottom: clamp(3rem, 8vw, 6rem); }
@@ -276,7 +287,8 @@ section + section { margin-top: clamp(4rem, 9vw, 7rem); }
 
 /* Tablet and phone */
 @media (max-width: 56rem) {
-  .intro-body, .split, .own { grid-template-columns: minmax(0, 1fr); }
+  .intro-body, .own, .exp li { grid-template-columns: minmax(0, 1fr); }
+  .exp-dates { padding-top: 0; }
   .ledger-cols { display: none; }
   .ledger { border-top: 1px solid var(--ink); }
   .entry summary {

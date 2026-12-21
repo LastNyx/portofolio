@@ -1,5 +1,5 @@
 <script setup>
-import { profile, clientWork, ownWork, earlier, stack } from './content.js'
+import { profile, experience, clientWork, ownWork, stack } from './content.js'
 
 </script>
 
@@ -7,6 +7,7 @@ import { profile, clientWork, ownWork, earlier, stack } from './content.js'
   <header class="top wrap">
     <a class="wordmark" href="#top">{{ profile.name }}</a>
     <nav aria-label="Sections">
+      <a href="#experience">Experience</a>
       <a href="#work">Work</a>
       <a href="#own">Own projects</a>
       <a href="#contact">Contact</a>
@@ -18,22 +19,38 @@ import { profile, clientWork, ownWork, earlier, stack } from './content.js'
       <h1>I build the systems small businesses keep their books&nbsp;in.</h1>
       <div class="intro-body">
         <p class="lede">
-          {{ profile.role }}, based in {{ profile.place }}. Most of my work is ERP software where sales,
-          stock and accounting share one database, so a sale and its journal entry can never disagree.
-          On my own time I build the agent tooling that helps me write it.
+          {{ profile.role }} since May 2022, based in {{ profile.place }}. I build REST APIs with NestJS
+          and front ends with React TypeScript, mostly point of sales, inventory and accounting systems for
+          local businesses. On my own time I build the AI agent tooling that helps me write them.
         </p>
         <dl class="facts">
           <div><dt>Writing code</dt><dd>since {{ profile.since }}</dd></div>
-          <div><dt>Day to day</dt><dd>NestJS, React, Vue, Kotlin</dd></div>
+          <div><dt>Day to day</dt><dd>NestJS, React TypeScript</dd></div>
           <div><dt>GitHub</dt><dd><a :href="profile.github">LastNyx</a></dd></div>
         </dl>
       </div>
     </section>
 
+    <section id="experience" class="wrap" aria-labelledby="exp-h">
+      <div class="section-head">
+        <h2 id="exp-h">Experience</h2>
+      </div>
+      <ol class="exp">
+        <li v-for="job in experience" :key="job.role + job.org">
+          <p class="exp-dates">{{ job.from }} to {{ job.to }}</p>
+          <div class="exp-main">
+            <h3>{{ job.role }}</h3>
+            <p class="exp-org">{{ job.org }}<span v-if="job.kind" class="muted"> · {{ job.kind }}</span></p>
+            <p class="exp-note">{{ job.note }}</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
     <section id="work" class="wrap" aria-labelledby="work-h">
       <div class="section-head">
-        <h2 id="work-h">Client work</h2>
-        <p>Built at GDI for clients I can't name. Open a row for the details.</p>
+        <h2 id="work-h">Projects at GDI</h2>
+        <p>Built alone or as part of the team. Clients stay unnamed. Open a row for the details.</p>
       </div>
 
       <div class="ledger" role="list">
@@ -78,24 +95,15 @@ import { profile, clientWork, ownWork, earlier, stack } from './content.js'
       </ul>
     </section>
 
-    <section class="wrap split" aria-label="Stack and earlier work">
+    <section class="wrap tools" aria-labelledby="tools-h">
       <div>
-        <h2>Tools I reach for</h2>
+        <h2 id="tools-h">Tools I reach for</h2>
         <dl class="stack">
           <div v-for="row in stack" :key="row.area">
             <dt>{{ row.area }}</dt>
             <dd>{{ row.items }}</dd>
           </div>
         </dl>
-      </div>
-      <div>
-        <h2>Earlier</h2>
-        <ul class="earlier">
-          <li v-for="item in earlier" :key="item.title">
-            <span>{{ item.title }}</span>
-            <span class="muted">{{ item.stack }}, {{ item.year }}</span>
-          </li>
-        </ul>
       </div>
     </section>
 
