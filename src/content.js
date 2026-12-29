@@ -132,3 +132,29 @@ export const stack = [
   { area: 'Data', items: 'PostgreSQL, MySQL' },
   { area: 'Ops', items: 'Docker, GitHub Actions, Linux' },
 ]
+
+export const footerLinks = [
+  {
+    title: 'On this page',
+    links: [
+      { label: 'Experience', href: '#experience' },
+      { label: 'Projects at GDI', href: '#work' },
+      { label: 'Own projects', href: '#own' },
+      { label: 'Tools', href: '#tools' },
+    ],
+  },
+  {
+    title: 'Source code',
+    links: [
+      { label: 'hermes-dev-team', href: 'https://github.com/LastNyx/hermes-dev-team' },
+      { label: 'This site', href: 'https://github.com/LastNyx/portofolio' },
+    ],
+  },
+  {
+    title: 'Find me',
+    links: [
+      { label: 'GitHub', href: profile.github },
+      { label: 'LinkedIn', href: profile.linkedin },
+    ],
+  },
+]
