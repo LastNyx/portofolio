@@ -44,6 +44,7 @@ export const clientWork = [
   {
     title: 'Integrated POS, inventory, logistic and HR system',
     status: 'Maintained',
+    phase: 'full',
     summary:
       'Built for a local tire, retread tire, roof and oxygen company, on top of the company base project. Live and in maintenance, which in practice means a steady stream of new features: item production, accounting and reporting so far.',
     detail: [
@@ -56,6 +57,7 @@ export const clientWork = [
   {
     title: 'Heavy vehicle rental system',
     status: 'Go-live soon',
+    phase: 'gibbous',
     summary:
       'Part of the team that is rebuilding and fixing a heavy vehicle rental system: contracts, vehicle transfers between projects, fuel tanks and fuel transfers.',
     detail: [
@@ -67,6 +69,7 @@ export const clientWork = [
   {
     title: 'Point of sales for a local supermarket',
     status: 'Maintained',
+    phase: 'full',
     summary:
       'Member of the team that built it, and still updating it while the stores use it every day. Each store runs its own server so the tills keep selling when the internet drops, and stores sync with one central system.',
     detail: [
@@ -77,6 +80,7 @@ export const clientWork = [
   {
     title: 'Company base project',
     status: 'Rebuilding',
+    phase: 'crescent',
     summary:
       'Helped create the base project the company starts new work from: services, error handler, authentication and authorization, and front-end templates. Now rebuilding it from scratch to replace the old one.',
     detail: [],
@@ -85,6 +89,7 @@ export const clientWork = [
   {
     title: 'Hospital canteen management',
     status: 'Done',
+    phase: 'full',
     summary: 'Added features to an existing hospital canteen management project.',
     detail: [],
     stack: ['Laravel', 'Vanilla JS'],
@@ -92,6 +97,7 @@ export const clientWork = [
   {
     title: 'ERP with a chat assistant',
     status: 'Built, awaiting a client',
+    phase: 'half',
     summary:
       'An ERP with an MCP server and a Telegram bot on top, so staff can look up stock or invoices from a chat instead of opening the web app.',
     detail: [],
@@ -100,6 +106,7 @@ export const clientWork = [
   {
     title: 'Offline sales-order app',
     status: 'In talks with a client',
+    phase: 'crescent',
     summary:
       'An Android app for salespeople who visit shops without signal: orders are written offline, synced when the connection comes back, and exported to Excel for the client\'s accounting software.',
     detail: [],
