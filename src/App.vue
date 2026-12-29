@@ -148,10 +148,10 @@ onMounted(() => {
         class="closing-art"
         src="/nyx-day.png"
         width="2688"
-        height="1152"
+        height="1352"
         loading="lazy"
         decoding="async"
-        alt="Nyx, goddess of night, drawn with fox ears, pulling a cloak of stars over a village where a few windows are still lit."
+        alt="Nyx, goddess of night, drawn in a heavy robe, drawing a cloak of stars over a village where a few windows are still lit."
       />
     </picture>
   </footer>

@@ -328,10 +328,10 @@ section + section { margin-top: clamp(4rem, 9vw, 7rem); }
   display: block;
   width: 100%;
   height: auto;
-  min-height: 22rem;
+  min-height: 19rem;
   margin-top: 2rem;
   object-fit: cover;
-  object-position: 68% 100%;
+  object-position: 96% 100%;
 }
 
 /* Tablet and phone */
