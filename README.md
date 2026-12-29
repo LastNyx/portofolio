@@ -12,4 +12,4 @@ npm run build     # production build into dist/
 npm run preview   # serve dist/
 ```
 
-The page follows the system colour scheme: ledger paper in light mode, night navy in dark mode.
+The page follows the system colour scheme: navy ink on cream in light mode, moonlight on navy in dark mode.

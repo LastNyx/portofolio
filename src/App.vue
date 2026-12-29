@@ -8,6 +8,13 @@ onMounted(() => {
   playScrollEntries()
 })
 
+// How far along a project is, as the lit part of a moon.
+const moon = {
+  crescent: 'M8 2a6 6 0 0 1 0 12a3 6 0 0 0 0-12',
+  half: 'M8 2a6 6 0 0 1 0 12z',
+  gibbous: 'M8 2a6 6 0 0 1 0 12a2.5 6 0 0 1 0-12',
+  full: 'M8 2a6 6 0 0 1 0 12a6 6 0 0 1 0-12',
+}
 </script>
 
 <template>
@@ -24,20 +31,22 @@ onMounted(() => {
   <main id="top">
     <section class="intro wrap">
       <h1>I build the systems small businesses keep their books&nbsp;in.</h1>
-      <div class="intro-body">
-        <p class="lede">
+      <p class="lede">
           {{ profile.role }} since May 2022, based in {{ profile.place }}. I build REST APIs with NestJS
           and front ends with React TypeScript, mostly point of sales, inventory and accounting systems for
           local businesses. I work AI-first: agents I built myself plan the tickets, write the code and review
           each other, and I read and approve every change before it merges.
-        </p>
-        <dl class="facts">
+      </p>
+      <picture class="intro-art">
+        <source srcset="/desk-night.png" media="(prefers-color-scheme: dark)" />
+        <img src="/desk-day.png" width="1792" height="2044" alt="An owl on a stack of books beside an open ledger and a lamp, on a table draped in a cloth of stars with a crescent moon." />
+      </picture>
+      <dl class="facts">
           <div><dt>Writing code</dt><dd>since {{ profile.since }}</dd></div>
           <div><dt>Day to day</dt><dd>NestJS, React TypeScript</dd></div>
           <div><dt>Workflow</dt><dd>AI agents, human review</dd></div>
           <div><dt>GitHub</dt><dd><a :href="profile.github">LastNyx</a></dd></div>
-        </dl>
-      </div>
+      </dl>
     </section>
 
     <section id="experience" class="wrap" aria-labelledby="exp-h">
@@ -49,14 +58,15 @@ onMounted(() => {
           <p class="exp-dates">{{ job.from }} to {{ job.to }}</p>
           <div class="exp-main">
             <h3>{{ job.role }}</h3>
-            <p class="exp-org">{{ job.org }}<span v-if="job.kind" class="muted"> · {{ job.kind }}</span></p>
+            <p class="exp-org">{{ job.org }}<span v-if="job.kind" class="muted nowrap">&nbsp;· {{ job.kind }}</span></p>
             <p class="exp-note">{{ job.note }}</p>
           </div>
         </li>
       </ol>
     </section>
 
-    <section id="work" class="wrap" aria-labelledby="work-h">
+    <section id="work" class="cloak" aria-labelledby="work-h">
+      <div class="wrap">
       <div class="section-head">
         <h2 id="work-h">Projects at GDI</h2>
         <p>Built alone or as part of the team. Clients stay unnamed. Open a row for the details.</p>
@@ -73,7 +83,7 @@ onMounted(() => {
               <span class="entry-summary">{{ job.summary }}</span>
             </span>
             <span class="entry-stack"><template v-for="(tech, i) in job.stack" :key="tech"><span class="nowrap">{{ tech }}</span>{{ i < job.stack.length - 1 ? ', ' : '' }}</template></span>
-            <span class="entry-status">{{ job.status }}</span>
+            <span class="entry-status"><svg class="moon" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.5" /><path :d="moon[job.phase]" /></svg>{{ job.status }}</span>
             <span class="toggle" aria-hidden="true"></span>
           </summary>
           <div class="entry-detail">
@@ -83,6 +93,7 @@ onMounted(() => {
             <p v-else class="muted">That's the whole story so far.</p>
           </div>
         </details>
+      </div>
       </div>
     </section>
 
